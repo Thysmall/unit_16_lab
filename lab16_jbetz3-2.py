@@ -49,4 +49,4 @@ figure = ex.scatter_geo(
     
 )
 
-figure.show()
+figure.write_html("global_fires_map.html")
